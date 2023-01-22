@@ -1,0 +1,1 @@
+- [ ] 챌린지 info 화면에서 fab init해주는 값 callback -> livedata 변경 필요
